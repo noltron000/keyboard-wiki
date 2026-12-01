@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Keyboard Wiki
 Check out the [instructions] and [proposal] for more details.
 There is also a [license].
